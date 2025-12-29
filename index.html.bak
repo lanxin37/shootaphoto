@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>stayrighthere.com</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap split">
+    <div class="media">
+        <img class="hero" src="assets/hero.jpg" alt="shootaphoto.com" />
+    </div>
+
+    <div class="copy">
+      <h1>stayrighthere.com</h1>
+      <p class="subtitle">
+        A brandable, emotionally resonant domain.<br>
+      </p>
+        <a class="btn" href="https://www.afternic.com/domain/shootaphoto.com" target="_blank" rel="noopener">
+        Buy now for $999
+        </a>
+    </div>
+    </main>
+  </body>
+</html>
